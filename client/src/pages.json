@@ -1,0 +1,159 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "同城跑腿",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "工作台登录"
+      }
+    },
+    {
+      "path": "pages/login/account",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "packages/user",
+      "pages": [
+        {
+          "path": "pages/home/index",
+          "style": { "navigationBarTitleText": "跑腿用户" }
+        },
+        {
+          "path": "pages/address/list",
+          "style": { "navigationBarTitleText": "地址簿" }
+        },
+        {
+          "path": "pages/address/edit",
+          "style": { "navigationBarTitleText": "编辑地址" }
+        },
+        {
+          "path": "pages/order/create",
+          "style": { "navigationBarTitleText": "发起跑腿" }
+        },
+        {
+          "path": "pages/order/list",
+          "style": { "navigationBarTitleText": "我的订单" }
+        },
+        {
+          "path": "pages/order/detail",
+          "style": { "navigationBarTitleText": "订单详情" }
+        },
+        {
+          "path": "pages/review/create",
+          "style": { "navigationBarTitleText": "评价骑士" }
+        },
+        {
+          "path": "pages/appeal/create",
+          "style": { "navigationBarTitleText": "发起申诉" }
+        },
+        {
+          "path": "pages/coupons/index",
+          "style": { "navigationBarTitleText": "我的补偿券" }
+        },
+        {
+          "path": "pages/mine/index",
+          "style": { "navigationBarTitleText": "我的" }
+        }
+      ]
+    },
+    {
+      "root": "packages/rider",
+      "pages": [
+        {
+          "path": "pages/index/index",
+          "style": { "navigationBarTitleText": "骑士工作台" }
+        },
+        {
+          "path": "pages/pool/index",
+          "style": { "navigationBarTitleText": "附近订单" }
+        },
+        {
+          "path": "pages/orders/index",
+          "style": { "navigationBarTitleText": "进行中订单" }
+        },
+        {
+          "path": "pages/order/detail",
+          "style": { "navigationBarTitleText": "配送详情" }
+        },
+        {
+          "path": "pages/cert/index",
+          "style": { "navigationBarTitleText": "实名认证" }
+        },
+        {
+          "path": "pages/income/index",
+          "style": { "navigationBarTitleText": "我的收益" }
+        }
+      ]
+    },
+    {
+      "root": "packages/cs",
+      "pages": [
+        {
+          "path": "pages/index/index",
+          "style": { "navigationBarTitleText": "客服工作台" }
+        },
+        {
+          "path": "pages/orders/index",
+          "style": { "navigationBarTitleText": "订单检索" }
+        },
+        {
+          "path": "pages/order/detail",
+          "style": { "navigationBarTitleText": "订单处理" }
+        },
+        {
+          "path": "pages/tickets/index",
+          "style": { "navigationBarTitleText": "申诉与投诉" }
+        },
+        {
+          "path": "pages/ticket/detail",
+          "style": { "navigationBarTitleText": "工单处理" }
+        }
+      ]
+    },
+    {
+      "root": "packages/admin",
+      "pages": [
+        {
+          "path": "pages/index/index",
+          "style": { "navigationBarTitleText": "管理工作台" }
+        },
+        {
+          "path": "pages/riders/index",
+          "style": { "navigationBarTitleText": "骑士认证审核" }
+        },
+        {
+          "path": "pages/dashboard/index",
+          "style": { "navigationBarTitleText": "数据看板" }
+        },
+        {
+          "path": "pages/pricing/index",
+          "style": { "navigationBarTitleText": "计价配置" }
+        },
+        {
+          "path": "pages/riders/list",
+          "style": { "navigationBarTitleText": "骑士管理" }
+        },
+        {
+          "path": "pages/riders/detail",
+          "style": { "navigationBarTitleText": "骑士详情" }
+        }
+      ]
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "同城跑腿",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f6f8"
+  }
+}
