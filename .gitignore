@@ -1,4 +1,4 @@
-# 依赖目录
+﻿# 依赖目录
 node_modules/
 
 # 构建产物
@@ -13,3 +13,7 @@ server/.env
 
 # 运行期上传的文件
 server/uploads/
+
+# 临时截图 / 空文件
+trae-share-*.png
+第一个终端.txt
